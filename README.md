@@ -41,4 +41,4 @@ A simple and responsive **Image Search Application** built with **HTML, CSS, and
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/ranjeetchauhan123/Image-search-APP.git
+   git clone https://github.com/rawatmohit1234/Image-search-APP.git
